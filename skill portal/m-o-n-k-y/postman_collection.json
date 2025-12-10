@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "Monky Job Portal - Minimal",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Signup",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"action\": \"signup\",\n  \"name\": \"Alice\",\n  \"email\": \"alice@example.com\",\n  \"password\": \"secret\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/auth", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "auth"] }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"action\": \"login\",\n  \"email\": \"alice@example.com\",\n  \"password\": \"secret\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/auth", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "auth"] }
+      }
+    },
+    {
+      "name": "Refresh Token",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"refreshToken\": \"<refresh-token-here>\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/auth/refresh", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "auth", "refresh"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "MATI",
+      "title": "Full Stack Developer",
+      "bio": "Passionate about building scalable applications and creating beautiful user experiences. 5+ years in web development.",
+      "avatar": "/avatars/user_mati.png",
+      "hourlyRate": 85,
+      "location": "San Francisco, CA",
+      "joinDate": "2022-03-15",
+      "rating": 4.9,
+      "totalJobs": 47,
+      "isAvailable": true,
+      "userType": "jobseeker",
+      "skills": [
+        {
+          "id": "skill-1",
+          "name": "React",
+          "proficiency": "expert",
+          "endorsements": 234,
+          "yearsOfExperience": 5
+        },
+        {
+          "id": "skill-2",
+          "name": "TypeScript",
+          "proficiency": "expert",
+          "endorsements": 198,
+          "yearsOfExperience": 4
+        },
+        {
+          "id": "skill-3",
+          "name": "Node.js",
+          "proficiency": "advanced",
+          "endorsements": 167,
+          "yearsOfExperience": 4
+        },
+        {
+          "id": "skill-4",
+          "name": "PostgreSQL",
+          "proficiency": "advanced",
+          "endorsements": 142,
+          "yearsOfExperience": 3
+        }
+      ]
+    },
+    {
+      "id": "user-2",
+      "name": "KRIMSON",
+      "title": "UI/UX Designer",
+      "bio": "Design systems specialist. Creating intuitive and beautiful interfaces for modern applications.",
+      "avatar": "/avatars/user_krimson.png",
+      "hourlyRate": 75,
+      "location": "Berlin, Germany",
+      "joinDate": "2021-07-22",
+      "rating": 4.8,
+      "totalJobs": 32,
+      "isAvailable": true,
+      "userType": "jobseeker",
+      "skills": [
+        {
+          "id": "skill-5",
+          "name": "Figma",
+          "proficiency": "expert",
+          "endorsements": 189,
+          "yearsOfExperience": 6
+        },
+        {
+          "id": "skill-6",
+          "name": "UI Design",
+          "proficiency": "expert",
+          "endorsements": 203,
+          "yearsOfExperience": 7
+        },
+        {
+          "id": "skill-7",
+          "name": "UX Research",
+          "proficiency": "advanced",
+          "endorsements": 156,
+          "yearsOfExperience": 5
+        },
+        {
+          "id": "skill-8",
+          "name": "Design Systems",
+          "proficiency": "advanced",
+          "endorsements": 134,
+          "yearsOfExperience": 4
+        }
+      ]
+    },
+    {
+      "id": "user-3",
+      "name": "PEK",
+      "title": "Backend Engineer",
+      "bio": "Building robust and scalable backend systems. Specialist in cloud infrastructure and microservices.",
+      "avatar": "/avatars/user_pek.png",
+      "hourlyRate": 95,
+      "location": "Amsterdam, Netherlands",
+      "joinDate": "2020-11-10",
+      "rating": 4.7,
+      "totalJobs": 56,
+      "isAvailable": false,
+      "userType": "jobseeker",
+      "skills": [
+        {
+          "id": "skill-9",
+          "name": "Python",
+          "proficiency": "expert",
+          "endorsements": 267,
+          "yearsOfExperience": 8
+        },
+        {
+          "id": "skill-10",
+          "name": "Kubernetes",
+          "proficiency": "advanced",
+          "endorsements": 201,
+          "yearsOfExperience": 5
+        },
+        {
+          "id": "skill-11",
+          "name": "AWS",
+          "proficiency": "advanced",
+          "endorsements": 189,
+          "yearsOfExperience": 6
+        },
+        {
+          "id": "skill-12",
+          "name": "Docker",
+          "proficiency": "expert",
+          "endorsements": 243,
+          "yearsOfExperience": 6
+        }
+      ]
+    },
+    {
+      "id": "employer-1",
+      "name": "TECH STARTUP",
+      "title": "Hiring Manager",
+      "bio": "We're building the next generation of AI-powered tools. Always looking for talented developers and designers.",
+      "avatar": "/avatars/user_joyboy.png",
+      "hourlyRate": 0,
+      "location": "New York, NY",
+      "joinDate": "2023-01-05",
+      "rating": 4.6,
+      "totalJobs": 12,
+      "isAvailable": true,
+      "userType": "employer",
+      "skills": []
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-1",
+      "fromUserId": "employer-1",
+      "toUserId": "user-1",
+      "jobTitle": "Senior React Developer",
+      "description": "Full-time position building scalable web applications",
+      "budget": 150000,
+      "status": "pending",
+      "createdAt": "2025-12-01"
+    },
+    {
+      "id": "offer-2",
+      "fromUserId": "employer-1",
+      "toUserId": "user-2",
+      "jobTitle": "Design System Lead",
+      "description": "Lead our design system initiative",
+      "budget": 140000,
+      "status": "accepted",
+      "createdAt": "2025-11-28"
+    }
+  ]
+}
